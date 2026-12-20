@@ -128,6 +128,7 @@ _Plugins for Krita_
 - [Better Color Cycler](https://krita-artists.org/t/plugin-better-color-cycler-improved-shortcuts-and-support-for-dial-accessories/64347) -  A Krita plugin with improved shortcuts and support for dial accessories.
 - [ColorPlus](https://krita-artists.org/t/colorplus-a-plugin-to-simulate-watercolor-painting/48685) - A Krita plugin to simulate watercolor painting.
 - [Oughtasave](https://krita-artists.org/t/oughtasave-plugin-an-autosave-replacement/54894) - A Krita plugin that replaces the default autosave feature.
+- [Pixel Image Import](https://github.com/blovett80/pixel-creative-plugins/tree/main/raster#krita) - Open a finished PixelDojo or PixelRouter image as a new Krita document from a link or completed job JSON.
 
 ## Textures and patterns
 
